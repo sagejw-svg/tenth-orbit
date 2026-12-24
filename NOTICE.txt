@@ -1,0 +1,51 @@
+The Tenth Orbit
+Copyright (c) 2026 James Wilson
+
+Free software under the GNU General Public License, version 2 or (at your
+option) any later version: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+The source is the unminified JavaScript this page loads.
+
+The rules follow the design of Dungeon Crawl Stone Soup (DCSS): turn-based
+time and speed, auto-explore, awareness and stealth, hand-built rooms inside
+generated levels. The code was written for this game and contains no DCSS
+source. DCSS: https://github.com/crawl/crawl
+
+Art: atlas.png is packed from the DCSS tiles, released under CC0 1.0 by the
+DCSS artists and based on RLTiles (http://rltiles.sourceforge.net/). Tiles
+that https://github.com/crawl/tiles lists as having an unclear license are
+not used.
+CC0: https://creativecommons.org/publicdomain/zero/1.0/
+
+Fonts, SIL Open Font License 1.1 (https://openfontlicense.org):
+Chakra Petch, copyright 2018 The Chakra Petch Project Authors.
+IBM Plex Sans Condensed, copyright 2019 IBM Corp.
+
+Original art
+The guns, gadgets, suits, station crew and machines named own/ in atlas.js were
+drawn for this game by a script in the dxedge repository
+(scripts/tenth_orbit_art.py). CC0.
+
+Sound effects
+From Kenney's Sci-Fi Sounds, Digital Audio, RPG Audio and Impact Sounds packs,
+https://kenney.nl/assets, released under CC0 1.0. Trimmed, levelled and
+converted to mp3.
+
+Music
+From OpenGameArt entries offered under CC0 1.0. Trimmed, levelled, looped and
+converted to mp3.
+Station: "Ganymede" by congusbongus
+  https://opengameart.org/content/ganymede
+Kestrel: "New Factory" from T&T free cyberpunk pack 2 by tricksntraps
+  https://opengameart.org/content/t-t-free-cyberpunk-pack-2
+Ochre Colony: "Currents" from T&T free cyberpunk pack by tricksntraps
+  https://opengameart.org/content/t-t-free-cyberpunk-pack
+The Pale Moon: "Eastern Arctic Dubstep" by VishwaJai
+  https://opengameart.org/content/eastern-arctic-dubstep
+Necropolis Moon: "Caves" from T&T free cyberpunk pack by tricksntraps
+  https://opengameart.org/content/t-t-free-cyberpunk-pack
+The Verdant Shelf: "Cathedral in the forest" by congusbongus
+  https://opengameart.org/content/cathedral-in-the-forest-ambient-loop
+Cinder: "Untitled metal track" by Kistol
+  https://opengameart.org/content/untitled-metal-track
+Docking ring: "Metal boss song" by ShggothSlave
+  https://opengameart.org/content/metal-boss-song
