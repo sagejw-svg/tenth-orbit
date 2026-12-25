@@ -26,19 +26,17 @@ There are four ways to play: Fixed (the same levels for everyone, every time), S
 
 The game at [dxedge.net/tenth-orbit](https://dxedge.net/tenth-orbit/) has optional accounts and a shared run board. The copy served from this repository is the same game with those parts switched off, because GitHub Pages cannot run a server. It keeps your runs, codex and settings in your browser and sends nothing anywhere.
 
-## Is it one HTML file?
+## Download and play offline
 
-No. It is one page, `index.html`, that loads five plain scripts, a stylesheet, one sheet of art, four font files and 33 sound files. That is about 13 MB in all, of which 12 MB is music. There is no build step and nothing is minified: the files here are the source.
+**[tenth-orbit.html](https://sagejw-svg.github.io/tenth-orbit/tenth-orbit.html)** is the whole game in one file, about 1 MB. Save it (right-click the link, then "Save link as"), then double-click it. It needs no internet connection and makes no network requests. It has the sound effects but not the music, and it keeps your runs in the browser you open it with.
 
-To run it yourself, download this repository and serve the folder with any static web server, for example:
+On an iPhone or iPad, use the web links above instead: iOS does not run a saved HTML file.
 
-    python3 -m http.server
-
-then open http://localhost:8000/. Opening `index.html` straight from disk may run without sound, because browsers stop a page on disk from loading its own sound files.
+The full game is one page, `index.html`, that loads five plain scripts, a stylesheet, one sheet of art, four font files and 33 sound files. That is about 13 MB in all, of which 12 MB is music. There is no build step for it and nothing is minified: the files here are the source. To run the full game yourself, download this repository and serve the folder with any static web server, for example `python3 -m http.server`.
 
 ## Development
 
-The game is developed in the [dxedge](https://github.com/sagejw-svg/dxedge) repository, under `frontend/public/tenth-orbit/`, with its tests and balance bots in `frontend/test/`. This repository is rebuilt from it with `node tools/sync.mjs /path/to/dxedge`. That script also lists every difference between the two copies.
+The game is developed in the [dxedge](https://github.com/sagejw-svg/dxedge) repository, under `frontend/public/tenth-orbit/`, with its tests and balance bots in `frontend/test/`. This repository is rebuilt from it with `node tools/sync.mjs /path/to/dxedge`. That script also lists every difference between the two copies. `tools/single.mjs` then packs the single file.
 
 ## License and credits
 

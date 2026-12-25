@@ -16,7 +16,7 @@ const here = join(dirname(fileURLToPath(import.meta.url)), '..')
 const from = process.argv[2] && join(process.argv[2], 'frontend/public/tenth-orbit')
 if (!from || !existsSync(join(from, 'engine.js'))) { console.error('Usage: node tools/sync.mjs /path/to/dxedge'); process.exit(1) }
 
-const KEEP = new Set(['screenshot.png', 'screenshot-title.png', '.git', '.nojekyll', 'README.md', 'LICENSE', 'tools'])
+const KEEP = new Set(['tenth-orbit.html', 'screenshot.png', 'screenshot-title.png', '.git', '.nojekyll', 'README.md', 'LICENSE', 'tools'])
 for (const f of readdirSync(here)) if (!KEEP.has(f)) rmSync(join(here, f), { recursive: true })
 cpSync(from, here, { recursive: true })
 
@@ -40,7 +40,7 @@ patch('index.html', [
   ['<script src="/lib/stat.js"></script>\n', ''],
   // Accounts and the run board need the server.
   ['<div class="starts more"><button id="board">Run board</button><button id="account">Account</button></div>',
-   '<div class="starts more" hidden><button id="board">Run board</button><button id="account">Account</button></div>\n      <p class="away">This copy keeps everything on your device. Accounts and the shared run board are at <a href="https://dxedge.net/tenth-orbit/">dxedge.net/tenth-orbit</a>.</p>'],
+   '<div class="starts more" hidden><button id="board">Run board</button><button id="account">Account</button></div>\n      <p class="away">This copy keeps everything on your device. Accounts and the shared run board are at <a href="https://dxedge.net/tenth-orbit/">dxedge.net/tenth-orbit</a>. To play offline, <a href="tenth-orbit.html" download>download the game as one file</a> (no music).</p>'],
 ])
 
 patch('ui.js', [
@@ -61,3 +61,4 @@ patch('NOTICE.txt', [
   ['drawn for this game (scripts/tenth_orbit_art.py). CC0.', 'drawn for this game by a script in the dxedge repository\n(scripts/tenth_orbit_art.py). CC0.'],
 ])
 console.log('Synced from', from)
+await import('./single.mjs')
